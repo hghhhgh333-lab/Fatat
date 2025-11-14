@@ -1,4 +1,2 @@
 pyTelegramBotAPI==4.19.1
 pykml==0.2.0
-
-lxml==
